@@ -1,0 +1,1 @@
+After the first wiki page, the next page you create is the second page.
