@@ -1,1 +1,1 @@
-After the first wiki page, the next page you create is the second page.
+After the [first wiki page](https://github.com/izenski/NextJsFramework/wiki), the next page you create is the second page.
